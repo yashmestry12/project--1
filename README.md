@@ -1,6 +1,6 @@
 # AI Summary Agent
 
-A Chrome extension with a floating cartoon agent 👾 that summarizes any webpage's text (or its main image) using AI, with text-to-speech playback in English and Hindi.
+A Chrome extension with a floating cartoon agent 👾 that summarizes any webpage's text using AI, with text-to-speech playback in English .
 
 ## Project Structure
 
